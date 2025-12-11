@@ -1,0 +1,16 @@
+{
+    "name": "grupo-1/trade-master",
+    "description": "grupo-1/trademaster",
+    "autoload": {
+        "psr-4": {
+            "Grupo-1\\TradeMaster\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "PixieXS",
+            "email": "PixieXS@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
